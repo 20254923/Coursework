@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Quiz Webpage</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #333;
+    }
+
+    .question {
+      margin-bottom: 20px;
+    }
+
+    .question h3 {
+      margin-bottom: 10px;
+      font-size: 1.1em;
+      color: #444;
+    }
+
+    input[type="text"] {
+      width: 95%;
+      padding: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    label {
+      display: block;
+      margin: 5px 0;
+      cursor: pointer;
+    }
+
+    .submit-btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      font-size: 16px;
+      background: #4CAF50;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .submit-btn:hover {
+      background: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Simple Quiz</h1>
+
+    <!-- 4 Textbox Questions -->
+    <div class="question">
+      <h3>1. What is your name?</h3>
+      <input type="text" name="q1">
+    </div>
+
+    <div class="question">
+      <h3>2. What is your Age?</h3>
+      <input type="text" name="q2">
+    </div>
+
+    <div class="question">
+      <h3>3. What is your favorite Color?</h3>
+      <input type="text" name="q3">
+    </div>
+
+    <div class="question">
+      <h3>4. What is your favorite Food?</h3>
+      <input type="text" name="q4">
+    </div>
+
+    <!-- 3 Radio Button Questions -->
+    <div class="question">
+      <h3>5. Which planet is known as the Red Planet?</h3>
+      <label><input type="radio" name="q5" value="Earth"> Earth</label>
+      <label><input type="radio" name="q5" value="Mars"> Mars</label>
+      <label><input type="radio" name="q5" value="Venus"> Venus</label>
+      <label><input type="radio" name="q5" value="Jupiter"> Jupiter</label>
+    </div>
+
+    <div class="question">
+      <h3>6. What is the largest mammal?</h3>
+      <label><input type="radio" name="q6" value="Elephant"> Elephant</label>
+      <label><input type="radio" name="q6" value="Blue Whale"> Blue Whale</label>
+      <label><input type="radio" name="q6" value="Giraffe"> Giraffe</label>
+      <label><input type="radio" name="q6" value="Shark"> Shark</label>
+    </div>
+
+    <div class="question">
+      <h3>7. Which gas do humans need to survive?</h3>
+      <label><input type="radio" name="q7" value="Carbon Dioxide"> Carbon Dioxide</label>
+      <label><input type="radio" name="q7" value="Oxygen"> Oxygen</label>
+      <label><input type="radio" name="q7" value="Hydrogen"> Hydrogen</label>
+      <label><input type="radio" name="q7" value="Nitrogen"> Nitrogen</label>
+    </div>
+
+    <!-- 3 Checkbox Questions -->
+    <div class="question">
+      <h3>8. Which of the following are fruits? (Choose all that apply)</h3>
+      <label><input type="checkbox" name="q8" value="Apple"> Apple</label>
+      <label><input type="checkbox" name="q8" value="Carrot"> Carrot</label>
+      <label><input type="checkbox" name="q8" value="Banana"> Banana</label>
+      <label><input type="checkbox" name="q8" value="Mango"> Mango</label>
+    </div>
+
+    <div class="question">
+      <h3>9. Which are programming languages? (Choose all that apply)</h3>
+      <label><input type="checkbox" name="q9" value="Python"> Python</label>
+      <label><input type="checkbox" name="q9" value="HTML"> HTML</label>
+      <label><input type="checkbox" name="q9" value="Java"> Java</label>
+      <label><input type="checkbox" name="q9" value="CSS"> CSS</label>
+    </div>
+
+    <div class="question">
+      <h3>10. Which are colors? (Choose all that apply)</h3>
+      <label><input type="checkbox" name="q10" value="Blue"> Blue</label>
+      <label><input type="checkbox" name="q10" value="Cat"> Cat</label>
+      <label><input type="checkbox" name="q10" value="Red"> Red</label>
+      <label><input type="checkbox" name="q10" value="Green"> Green</label>
+    </div>
+
+    <!-- Submit Button -->
+    <button class="submit-btn">Submit Quiz</button>
+  </div>
+</body>
+</html>
